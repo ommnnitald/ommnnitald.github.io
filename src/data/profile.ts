@@ -444,3 +444,4 @@ export const educationData = {
   designation: "Institute of National Importance",
   period: "2016 – 2020",
 };
+
